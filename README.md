@@ -57,7 +57,7 @@ Second-Year Software Engineering Student at McMaster University | Aspiring Softw
 ⚙️ Automation
 🎨 UI/UX Prototyping
 ## 📬 Let's Connect!
-📧 Email: haroldle2735@gmail.com <br>
-🌐 Portfolio: https://hale0123.github.io/le-portfolio/ <br>
-🔗 LinkedIn: www.linkedin.com/in/harold-le <br>
-💻 GitHub: https://github.com/Hale0123
+📧 Email: tri.le.swe@gmail.com <br>
+🌐 Portfolio: https://TriBuuLe.github.io/le-portfolio/ <br>
+🔗 LinkedIn: www.linkedin.com/in/tri-buu-le <br>
+💻 GitHub: https://github.com/TriBuuLe
