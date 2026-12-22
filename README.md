@@ -1,9 +1,8 @@
 # 👋 Hi, I'm Tri Le!
 ## 🚀 About Me
-
+i’m tri. mostly backend and infras.
 
 ## 🛠️ Tech Stack
-i’m tri. mostly backend and infras.
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
