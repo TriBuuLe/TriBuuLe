@@ -1,8 +1,9 @@
 # 👋 Hi, I'm Tri Le!
 ## 🚀 About Me
-Second-Year Software Engineering Student at McMaster University | Aspiring Software Engineer | Passionate About Problem Solving & Innovation. Inspired by innovation and technology I want to use my creativity to help craft the future digital era and shape a brighter world. Feel free to reach out and connect with me.
+
 
 ## 🛠️ Tech Stack
+i’m tri. mostly backend and infras.
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
